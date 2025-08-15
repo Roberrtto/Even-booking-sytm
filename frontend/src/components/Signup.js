@@ -33,7 +33,7 @@ const Signup = () => {
         JSON.stringify({ username, role: loginResponse.data.role })
       );
 
-      navigate('/home');
+      navigate('/');
     } catch (err) {
       if (err.response && err.response.data && err.response.data.error) {
         setError(err.response.data.error);

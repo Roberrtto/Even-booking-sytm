@@ -20,7 +20,7 @@ const Login = () => {
 
       const { role, username } = response.data;
       localStorage.setItem('user', JSON.stringify({ username, role }));
-      navigate('/home');
+      navigate('/');
     } catch (err) {
       setError('Invalid email or password');
     }

@@ -22,7 +22,7 @@ function BrowseEvents() {
   }, []);
 
   const fetchEvents = () => {
-    axios.get('http://localhost:5000/api/events')
+    axios.get('http://localhost:5000/events')
       .then(res => {
         setEvents(res.data);
         setLoading(false);
