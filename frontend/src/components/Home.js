@@ -22,7 +22,6 @@ const Home = () => {
               <ul className="card-actions">
                 <li onClick={() => navigate("/create-event")}>Create Events</li>
                 <li onClick={() => navigate("/delete-event")}>Delete Events</li>
-                <li onClick={() => navigate("/view-attendees")}>View Attendees</li>
               </ul>
             </div>
 
@@ -33,7 +32,6 @@ const Home = () => {
               <ul className="card-actions">
                 <li onClick={() => navigate("/register-event")}>Register for Events</li>
                 <li onClick={() => navigate("/unregister-event")}>Unregister from Events</li>
-                <li onClick={() => navigate("/event-details")}>View Event Details</li>
               </ul>
             </div>
           </div>
